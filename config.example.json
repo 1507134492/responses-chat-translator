@@ -1,0 +1,1 @@
+{"listen_host":"0.0.0.0","listen_port":7865,"local_key":"set-a-strong-local-key","upstream_base":"https://your-upstream.example/v1","upstream_key":"sk-your-upstream-key"}
